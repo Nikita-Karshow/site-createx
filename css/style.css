@@ -1054,6 +1054,7 @@ html, body {
 }
 
 .program__content {
+    max-width: 600px;
     margin-right: 30px;
 }
 
@@ -1065,6 +1066,10 @@ html, body {
 
 .program__acc-item {
     margin-bottom: 24px;
+}
+
+.program__acc-link {
+    display: block;
     padding-left: 40px;
 }
 
@@ -1077,6 +1082,7 @@ html, body {
     color: #1e212c;
     line-height: 30px;
     font-size: 20px;
+    position: relative;
 }
 
 .progeam__acc-head span {
@@ -1086,4 +1092,29 @@ html, body {
     line-height: 30px;
 }
 
-.program__acc-text {}
+.progeam__acc-head::before,
+.progeam__acc-head::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: -40px;
+    width: 18px;
+    height: 2px;
+    background-color: #ff3f3a;
+    border-radius: 2px;
+}
+
+.progeam__acc-head::after {
+    transform: rotate(90deg);
+    transition: all .3s;
+}
+
+.program__acc-text {
+    margin-top: 16px;
+}
+
+.program__acc-link--activ .progeam__acc-head::after {
+    transform: rotate(0deg);
+}
+
+
