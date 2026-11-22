@@ -70,7 +70,16 @@ document.addEventListener('DOMContentLoaded', function () {
 
     $('.program__acc-link').on('click', function (e) {
         e.preventDefault()
-        $(this).toggleClass('program__acc-link--activ')
-        $(this).children('.program__acc-text').slideToggle()
+
+        if ($(this).hasClass('program__acc-link--activ')) {
+            $(this).removeClass('program__acc-link--activ')
+            $(this).children('.program__acc-text').slideUp()
+        } else {
+            $('.program__acc-link').removeClass('program__acc-link--activ')
+            $('.program__acc-text').slideUp()
+
+            $(this).addClass('program__acc-link--activ')
+            $(this).children('.program__acc-text').slideDown()
+        }
     })
 });
