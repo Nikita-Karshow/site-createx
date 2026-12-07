@@ -22,6 +22,10 @@ document.addEventListener('DOMContentLoaded', function () {
         infinite: true,
         draggable: false,
         waitForAnimate: false,
+        responsive: [
+            { breakpoint: 1201, settings: { slidesToShow: 3, draggable: true } },
+            { breakpoint: 768, settings: { slidesToShow: 1, draggable: true } }
+        ],
         // responsive:
         //     [
         //         {
@@ -81,5 +85,9 @@ document.addEventListener('DOMContentLoaded', function () {
             $(this).addClass('program__acc-link--activ')
             $(this).children('.program__acc-text').slideDown()
         }
+    })
+
+    $('.burger').on('click', function () {
+        $('.header__top').toggleClass('header__top--open')
     })
 });
