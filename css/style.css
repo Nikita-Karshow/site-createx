@@ -125,6 +125,10 @@ html, body {
     display: none;
 }
 
+.header__mobile-bar {
+    display: none;
+}
+
 .header__top {}
 
 .header__top-inner {
@@ -1980,23 +1984,39 @@ html, body {
     }
 
     .header__play {
-        max-width: calc(100% - 48px);
+        max-width: 100%;
+        margin-bottom: 20px;
+        font-size: 14px;
     }
 
     .header__play svg {
         flex-shrink: 0;
+        width: 40px;
+        height: 40px;
+        margin-right: 12px;
     }
 
     .header__row-item {
         width: 100%;
+        min-width: 0;
         max-width: none;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 4px;
+        text-align: center;
+        font-size: 14px;
+        line-height: 1.4;
+        font-weight: 400;
     }
 
     .header__row-item span {
-        width: 108px;
+        width: auto;
         flex-shrink: 0;
-        text-align: right;
-        font-size: 40px;
+        margin-right: 0;
+        text-align: center;
+        font-size: 36px;
+        line-height: 1.15;
+        font-variant-numeric: tabular-nums;
     }
 
     .progeam__acc-head span {
@@ -2112,14 +2132,44 @@ html, body {
 
     .header {
         height: auto;
-        padding-top: 80px;
-        padding-bottom: 40px;
+        padding-top: 24px;
+        padding-bottom: 32px;
+        background: linear-gradient(135deg, #ffded4, #ffebe5);
+    }
+
+    .header__mobile-bar {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        height: 44px;
+        margin-bottom: 36px;
+    }
+
+    .header__mobile-logo {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+    .header__mobile-logo img {
+        display: block;
+        width: 130px;
+        height: auto;
+    }
+
+    .header .burger {
+        top: 24px;
+        right: 15px;
+        width: 44px;
+        height: 44px;
+        align-items: center;
+        justify-content: center;
     }
 
     .header__body-inner {
         height: auto;
         justify-content: flex-start;
-        gap: 40px;
+        gap: 32px;
     }
 
     /* Остальные секции: телефон */
@@ -2207,9 +2257,9 @@ html, body {
     .header__content-buttons {
         flex-direction: column;
         align-items: stretch;
-        gap: 16px;
+        gap: 12px;
         width: 100%;
-        max-width: 320px;
+        max-width: none;
 
     }
 
@@ -2218,24 +2268,37 @@ html, body {
         width: 100%;
         max-width: 100%;
         text-align: center;
+        padding-left: 20px;
+        padding-right: 20px;
+        line-height: 50px;
+        min-height: 50px;
+        border-radius: 6px;
+    }
+
+    .header__content-btn:not(.button--empty) {
+        order: -1;
     }
 
     .header__title {
-        font-size: 40px;
+        font-size: clamp(32px, 8.8vw, 40px);
+        line-height: 1.18;
+        letter-spacing: -0.02em;
         min-width: 0;
+        max-width: none;
         margin-bottom: 24px;
     }
 
     .header__row {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: flex-start;
-        gap: 24px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+        justify-items: center;
+        gap: 24px 16px;
         margin-bottom: 0;
-        width: max-content;
+        width: 100%;
         max-width: 100%;
-        align-self: center;
+        padding-top: 24px;
+        border-top: 1px solid rgba(30, 33, 44, 0.12);
     }
 
 }
