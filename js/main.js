@@ -89,5 +89,23 @@ document.addEventListener('DOMContentLoaded', function () {
 
     $('.burger').on('click', function () {
         $('.header__top').toggleClass('header__top--open')
+        const isOpen = $('.header__top').hasClass('header__top--open')
+        $(this).attr('aria-expanded', String(isOpen))
+        $(this).attr('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню')
+    })
+
+    function closeMobileMenu() {
+        $('.header__top').removeClass('header__top--open')
+        $('.burger').attr('aria-expanded', 'false').attr('aria-label', 'Открыть меню')
+    }
+
+    $('.header__top a').on('click', closeMobileMenu)
+
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') closeMobileMenu()
+    })
+
+    document.addEventListener('click', function (event) {
+        if (!event.target.closest('.header__top, .burger')) closeMobileMenu()
     })
 });

@@ -1152,6 +1152,7 @@ html, body {
 .blog__btn {
     border-radius: 4px;
     padding: 0 40px;
+    width: auto;
     flex-shrink: 0;
     height: 52px;
 
@@ -1948,6 +1949,174 @@ html, body {
 }
 
 @media (max-width: 767px) {
+    .button:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    .header__nav-link {
+        display: block;
+        padding: 8px 0;
+    }
+
+    .header__body {
+        flex: none;
+    }
+
+    .header__main {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .header__content {
+        width: 100%;
+        min-width: 0;
+        margin-right: 0;
+    }
+
+    .header__play {
+        max-width: calc(100% - 48px);
+    }
+
+    .header__play svg {
+        flex-shrink: 0;
+    }
+
+    .header__row-item {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .header__row-item span {
+        width: 108px;
+        flex-shrink: 0;
+        text-align: right;
+        font-size: 40px;
+    }
+
+    .progeam__acc-head span {
+        margin-right: 6px;
+    }
+
+    .about__number {
+        align-items: center;
+        text-align: center;
+    }
+
+    .about__number span {
+        margin-right: 0;
+    }
+
+    .about__image-box img,
+    .sert__image-box img,
+    .direction__image-box img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .direction__image-box {
+        background: #f4f5f6;
+        aspect-ratio: 390 / 200;
+        overflow: hidden;
+    }
+
+    .direction__image-box img {
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .team__socials {
+        top: auto;
+        min-height: 64px;
+        padding: 16px;
+        background: linear-gradient(transparent, rgba(30, 33, 44, .6));
+    }
+
+    .team__socials-link path {
+        fill: #fff;
+    }
+
+    .team__info-name {
+        overflow-wrap: anywhere;
+    }
+
+    .testimonials__user {
+        align-items: flex-start;
+    }
+
+    .testimonials__avatar img {
+        display: block;
+        width: 56px;
+        height: 56px;
+        object-fit: cover;
+    }
+
+    .blog__item-image {
+        aspect-ratio: 390 / 300;
+        border-radius: 4px;
+        overflow: hidden;
+        background: #f4f5f6;
+    }
+
+    .blog__inner-info {
+        row-gap: 8px;
+        font-size: 13px;
+        color: #787a80;
+    }
+
+    .blog__info-date,
+    .blog__info-duration {
+        white-space: nowrap;
+    }
+
+    .contact__socials {
+        gap: 24px;
+    }
+
+    .contact__map {
+        border-radius: 4px;
+        overflow: hidden;
+        background: #f4f5f6;
+    }
+
+    .contact__item-link,
+    .contact__item-address {
+        font-size: 16px;
+    }
+
+    .questions__form-input,
+    .questions__form-text {
+        font: inherit;
+        font-size: 16px;
+        padding: 12px 16px;
+    }
+
+    .questions__form-row--bottom {
+        margin-bottom: 0;
+    }
+
+    .questions__form-checkbox {
+        width: 16px;
+        height: 16px;
+    }
+
+    .footer__form-input {
+        font-size: 16px;
+    }
+
+    .header {
+        height: auto;
+        padding-top: 80px;
+        padding-bottom: 40px;
+    }
+
+    .header__body-inner {
+        height: auto;
+        justify-content: flex-start;
+        gap: 40px;
+    }
+
     /* Остальные секции: телефон */
     .heading__title { font-size: 30px; }
     .heading__subtitle { font-size: 14px; }
@@ -1964,7 +2133,7 @@ html, body {
     .about__btn { text-align: center; white-space: normal; }
     .about__values { flex-direction: column; align-items: stretch; }
     .about__numbers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; width: 100%; }
-    .about__number { flex-direction: column; align-items: flex-start; margin-bottom: 0; white-space: normal; }
+    .about__number { flex-direction: column; align-items: center; margin-bottom: 0; white-space: normal; }
     .about__number span { margin-right: 0; font-size: 36px; }
 
     .direction__list { grid-template-columns: minmax(0, 1fr); }
@@ -2032,21 +2201,24 @@ html, body {
 
     .header__content-buttons {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: stretch;
         gap: 16px;
+        width: 100%;
+        max-width: 320px;
 
     }
 
     .header__content-btn {
         margin-right: 0;
         width: 100%;
-        max-width: 200px;
+        max-width: 100%;
         text-align: center;
     }
 
     .header__title {
         font-size: 40px;
-        min-width: 327px;
+        min-width: 0;
+        margin-bottom: 24px;
     }
 
     .header__row {
@@ -2055,6 +2227,7 @@ html, body {
         align-items: center;
         justify-content: flex-start;
         gap: 24px;
+        margin-bottom: 0;
     }
 
 }
