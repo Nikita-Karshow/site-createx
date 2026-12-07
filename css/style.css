@@ -319,7 +319,7 @@ html, body {
         position: absolute;
         top: -80px;
         right: -140px;
-        background: url("/images/decor/1.svg");
+        background: url("../images/decor/1.svg");
         width: 100px;
         height: 85px;
     }
@@ -423,7 +423,7 @@ html, body {
     &::before {
         display: block;
         content: "";
-        background: url(/images/decor/2.svg) 0 0 no-repeat;
+        background: url(../images/decor/2.svg) 0 0 no-repeat;
         position: absolute;
         width: 138px;
         height: 115px;
@@ -437,7 +437,7 @@ html, body {
         content: "";
         width: 242px;
         height: 242px;
-        background: url(/images/decor/3.svg) 0 0 no-repeat;
+        background: url(../images/decor/3.svg) 0 0 no-repeat;
         top: -60px;
         right: -185px;
     }
@@ -589,7 +589,7 @@ html, body {
 
     &::after {
         content: "";
-        background: url(/images/icons/arrow-right.svg) 0 2px / 100% no-repeat;
+        background: url(../images/icons/arrow-right.svg) 0 2px / 100% no-repeat;
         width: 24px;
         height: 24px;
         display: block;
@@ -618,7 +618,7 @@ html, body {
         content: "";
         width: 60px;
         height: 60px;
-        background: url(/images/decor/4.svg) 0 0 no-repeat;
+        background: url(../images/decor/4.svg) 0 0 no-repeat;
         top: -15px;
         left: -190px;
     }
@@ -659,7 +659,7 @@ html, body {
 .team {
     /* background-color: #f4f5f6;
     padding-bottom: 180px; */
-    background: url(/images/decor/team-bg.svg) 200px 30px no-repeat, #f4f5f6;
+    background: url(../images/decor/team-bg.svg) 200px 30px no-repeat, #f4f5f6;
 }
 
 .team__inner {}
@@ -1240,17 +1240,17 @@ html, body {
 
 .blog__item-image span::before {
     content: '';
-    background: url("/images/icons/podcast-icon.svg") 0 0 / 100% no-repeat;
+    background: url("../images/icons/podcast-icon.svg") 0 0 / 100% no-repeat;
     width: 12px;
     height: 16px;
 }
 
 .blog__item--video .blog__item-image span::before {
-    background-image: url("/images/icons/play-mini-icon.svg");
+    background-image: url("../images/icons/play-mini-icon.svg");
 }
 
 .blog__item--article .blog__item-image span::before {
-    background-image: url("/images/icons/article-icon.svg");
+    background-image: url("../images/icons/article-icon.svg");
 }
 
 .blog__item--article .blog__info-date {
@@ -1288,7 +1288,7 @@ html, body {
 .blog__info-date::before {
     display: inline-block;
     content: '';
-    background: url("/images/icons/calendar-icon.svg");
+    background: url("../images/icons/calendar-icon.svg");
     width: 15px;
     height: 15px;
 }
@@ -1312,7 +1312,7 @@ html, body {
 .blog__info-duration::before {
     display: inline-block;
     content: '';
-    background: url("/images/icons/time-icon.svg");
+    background: url("../images/icons/time-icon.svg");
     width: 15px;
     height: 15px;
 }
@@ -1747,7 +1747,7 @@ html, body {
     color: #ff3f3a;
     font-size: 18px;
     vertical-align: middle;
-    background: url("/images/icons/love.svg") center / contain no-repeat;
+    background: url("../images/icons/love.svg") center / contain no-repeat;
 }
 
 .footer__go-top {
