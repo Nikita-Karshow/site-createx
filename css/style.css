@@ -1152,7 +1152,7 @@ html, body {
 .blog__btn {
     border-radius: 4px;
     padding: 0 40px;
-    width: 159px;
+    flex-shrink: 0;
     height: 52px;
 
 }
