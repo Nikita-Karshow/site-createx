@@ -1808,6 +1808,7 @@ html, body {
     .team__slider, .testimonials__slider { min-width: 0; }
     .team__heading { padding-right: 100px; margin-bottom: 40px; }
     .team__image { max-width: none; height: auto; aspect-ratio: 285 / 340; }
+    .team__image-box { max-width: 285px; margin-left: auto; margin-right: auto; }
     .team__socials { transform: none; }
     .testimonials__slide { padding: 40px 32px; }
     .testimonials__heading { margin-bottom: 40px; }
@@ -1900,6 +1901,10 @@ html, body {
         gap: 20px;
     }
 
+    .header__user {
+        margin-left: 0;
+    }
+
     .header__nav-list {
         flex-direction: column;
         gap: 16px;
@@ -1984,7 +1989,7 @@ html, body {
 
     .header__row-item {
         width: 100%;
-        max-width: 300px;
+        max-width: none;
     }
 
     .header__row-item span {
@@ -2146,7 +2151,7 @@ html, body {
 
     .team__heading { padding-right: 0; padding-bottom: 56px; margin-bottom: 24px; }
     .team__slider-arrows { top: auto; bottom: 8px; right: 12px; }
-    .team__image-box { max-width: 320px; margin-left: auto; margin-right: auto; }
+    .team__image-box { max-width: 285px; margin-left: auto; margin-right: auto; }
     .team__info { text-align: center; }
     .testimonials__slider-wrapper { padding: 0; margin-bottom: 24px; }
     .testimonials__arrow { display: none; }
@@ -2228,6 +2233,9 @@ html, body {
         justify-content: flex-start;
         gap: 24px;
         margin-bottom: 0;
+        width: max-content;
+        max-width: 100%;
+        align-self: center;
     }
 
 }
